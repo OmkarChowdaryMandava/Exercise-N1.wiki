@@ -1,17 +1,17 @@
 Welcome to the Exercise-N1 wiki!
 
 # [Heroku-Express](https://github.com/OmkarChowdaryMandava/Exercise-N1/blob/master/NodeJsMongoDB-main/1.png)
-# [Database-Console](https://github.com/manishkakarla/Exercise-N1/wiki/Database-console)
+# [Database-Console](https://github.com/OmkarChowdaryMandava/Exercise-N1/blob/master/NodeJsMongoDB-main/2.png)
 # 1. Heroku-Express
 ## Step 1: Create a project with express and nodejs
 ## Step 2: Install all the required dependencies using npm i express mongodb mongoose ejs
-![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/1.png)
+![](https://github.com/OmkarChowdaryMandava/Exercise-N1/blob/master/NodeJsMongoDB-main/3.png)
 
 ## Step 3: Create database for this app using mongodb atlas and also create collection and insert data into the collection and Retrieve data created from the database and it can be verified by using the localhost/db url.
 ## Step 4: Do "npm start". This will run the server locally.
-![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/Screenshot%202021-03-15%20194701.png)
-![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/3.png)
-![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/4.png)
+![](https://github.com/OmkarChowdaryMandava/Exercise-N1/blob/master/NodeJsMongoDB-main/4.png)
+![](https://github.com/OmkarChowdaryMandava/Exercise-N1/blob/master/NodeJsMongoDB-main/5.png)
+![](https://github.com/OmkarChowdaryMandava/Exercise-N1/blob/master/NodeJsMongoDB-main/6.png)
 ## Step 5: Push your code to the github repository and make it public
 ## Step 6: Creating heroku app in the ide terminal with the following commands
 
